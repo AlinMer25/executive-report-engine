@@ -52,6 +52,10 @@ Cada corrida produce **dos documentos**:
 - **El resumen no calcula nada.** Todo dato del Resumen y QA existe en el informe completo, y un test lo verifica cifra por cifra.
 - **El texto lo termina el analista.** El motor escribe frases plantilla con los números y deja marcas `[Completar: …]` donde hace falta interpretación. No inventa explicaciones.
 
+### Implementación asistida con IA
+
+En [docs/prompts](docs/prompts) hay 8 prompts listos para usar con cualquier asistente de IA: diagnosticar si una planilla sirve para el motor, implementarlo paso a paso, adaptar la configuración, reparar los datos, completar el informe, redactar las recomendaciones, ensayar la reunión y resolver errores.
+
 ## Uso
 
 ### Instalación
@@ -171,8 +175,8 @@ python -m pytest      # 186 passed
 | F3 · Anonimización y datos sintéticos | ✔ |
 | F4 · Generación del informe y del resumen | ✔ |
 | F5 · Documentación y defensa | en curso |
-| F6 · Mapeo configurable de columnas | pendiente |
-| F7 · Monitor semanal y quincenal con proyección | pendiente |
+| F6 · Monitor semanal y quincenal con proyección | pendiente |
+| F7 · Mapeo configurable de columnas| pendiente |
 
 ## Autor
 
