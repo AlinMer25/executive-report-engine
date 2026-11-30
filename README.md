@@ -162,6 +162,7 @@ python -m pytest      # 186 passed
 |---|---|
 | [01 · Inventario de secciones](docs/01-inventario-de-secciones.md) | Qué contenían los informes manuales, sección por sección, antes de escribir código |
 | [02 · Spec del modelo](docs/02-spec-del-modelo.md) | El contrato del motor: secciones, parámetros, umbrales, invariantes y decisiones |
+| [03 · Decisiones y lecciones](docs/03-decisiones-y-lecciones.md) | Por qué el motor es como es, y qué enseñaron los datos reales |
 | [04 · Política de anonimización](docs/04-politica-de-anonimizacion.md) | Qué se publica, qué no y cómo |
 | [00 · Apuntes de método](docs/00-apuntes-de-metodo.md) | Lo que aprendí construyéndolo: git, datos, tests y diseño |
 
