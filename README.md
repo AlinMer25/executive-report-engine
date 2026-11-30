@@ -14,7 +14,7 @@ Toma la planilla de ventas de un canal de e-commerce multimarketplace y genera, 
 
 Durante seis meses armé a mano el informe mensual de ventas del canal de dropshipping que analizo. Cada mes repetía las mismas cuentas, y cada mes aparecían los mismos problemas:
 
-- **Cifras que cambiaban después de publicadas.** La planilla de ventas se sigue cargando después del cierre del mes, ya que se facturan ventas varios días despues: un mes presentado con 23,04% de margen terminó siendo 24,51%. La caída que se había informado venía casi entera de la carga de datos.
+- **Cifras que cambiaban después de publicadas.** La planilla se seguía cargando después del cierre: un mes presentado con 23,04% de margen terminó siendo 24,51%. La caída que se había informado venía casi entera de la carga de datos.
 - **La misma métrica con dos valores** en documentos distintos, sin que ninguno dijera de dónde salía cada uno.
 - **Errores silenciosos.** Un costo que la búsqueda no encontraba quedaba en $0,00, y la venta sumaba como ganancia casi todo su monto. Ninguna fórmula daba error.
 
@@ -52,17 +52,13 @@ Cada corrida produce **dos documentos**:
 - **El resumen no calcula nada.** Todo dato del Resumen y QA existe en el informe completo, y un test lo verifica cifra por cifra.
 - **El texto lo termina el analista.** El motor escribe frases plantilla con los números y deja marcas `[Completar: …]` donde hace falta interpretación. No inventa explicaciones.
 
-### Implementación asistida con IA
-
-En [docs/prompts](docs/prompts) hay 8 prompts listos para usar con cualquier asistente de IA: diagnosticar si una planilla sirve para el motor, implementarlo paso a paso, adaptar la configuración, reparar los datos, completar el informe, redactar las recomendaciones, ensayar la reunión y resolver errores.
-
 ## Uso
 
 ### Instalación
 
 ```bash
-git clone https://github.com/AlinMer25/executive-report-engine.git
-cd executive-report-engine
+git clone https://github.com/AlinMer25/analytical-green-contrast.git
+cd analytical-green-contrast
 python -m venv .venv
 source .venv/Scripts/activate      # Windows (Git Bash). En Linux/Mac: .venv/bin/activate
 pip install -r requirements.txt
@@ -162,7 +158,6 @@ python -m pytest      # 186 passed
 |---|---|
 | [01 · Inventario de secciones](docs/01-inventario-de-secciones.md) | Qué contenían los informes manuales, sección por sección, antes de escribir código |
 | [02 · Spec del modelo](docs/02-spec-del-modelo.md) | El contrato del motor: secciones, parámetros, umbrales, invariantes y decisiones |
-| [03 · Decisiones y lecciones](docs/03-decisiones-y-lecciones.md) | Por qué el motor es como es, y qué enseñaron los datos reales |
 | [04 · Política de anonimización](docs/04-politica-de-anonimizacion.md) | Qué se publica, qué no y cómo |
 | [00 · Apuntes de método](docs/00-apuntes-de-metodo.md) | Lo que aprendí construyéndolo: git, datos, tests y diseño |
 
@@ -176,8 +171,8 @@ python -m pytest      # 186 passed
 | F3 · Anonimización y datos sintéticos | ✔ |
 | F4 · Generación del informe y del resumen | ✔ |
 | F5 · Documentación y defensa | en curso |
-| F6 · Monitor semanal y quincenal con proyección | pendiente |
-| F7 · Mapeo configurable de columnas| pendiente |
+| F6 · Mapeo configurable de columnas | pendiente |
+| F7 · Monitor semanal y quincenal con proyección | pendiente |
 
 ## Autor
 
